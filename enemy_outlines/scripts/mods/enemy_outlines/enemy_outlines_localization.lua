@@ -5,6 +5,18 @@ return {
 	mod_description = {
 		en = "Highlights specials, elites, and enemies with outlines. Outlines do not show through walls.",
 	},
+	tab_general = {
+		en = "General",
+	},
+	tab_enemy_colors = {
+		en = "Enemy Colors",
+	},
+	tab_game_highlights = {
+		en = "Game Highlights",
+	},
+	group_general = {
+		en = "Targeting & Distance",
+	},
 	group_human_bosses = {
 		en = "Human Bosses (Captains, Twins)",
 	},
@@ -24,7 +36,7 @@ return {
 		en = "Enable Disabler Outlines",
 	},
 	group_ranged_specials = {
-		en = "Ranged Specials (Snipers, Flamers, Bombers)",
+		en = "Ranged Specials (Flamers, Bombers)",
 	},
 	title_outline_ranged_specials = {
 		en = "Outline Ranged Specials",
@@ -91,5 +103,44 @@ return {
 	},
 	title_outline_chaff = {
 		en = "Enable Chaff Outlines",
+	},
+	group_snipers = {
+		en = "Snipers",
+	},
+	title_outline_snipers = {
+		en = "Enable Sniper Outlines",
+	},
+	group_game_highlights = {
+		en = "Game Highlights",
+	},
+	title_show_pings = {
+		en = "Show Ping Highlights",
+	},
+	title_show_focus_target = {
+		en = "Show Veteran Focus Target! Highlights",
+	},
+	title_show_executioners_stance = {
+		en = "Show Veteran Executioner's Stance Highlights",
+	},
+	title_show_novitiate_taunt = {
+		en = "Show Sister Novitiate Taunt Highlights",
+	},
+	title_show_disrupt_destiny = {
+		en = "Show Psyker Disrupt Destiny Highlights",
+	},
+	title_show_execution_order = {
+		en = "Show Arbitrator Execution Order Highlights",
+	},
+	title_show_verispex = {
+		en = "Show Arbitrator Verispex Installation Highlights",
+	},
+	title_show_companion_orders = {
+		en = "Show Companion Attack Order Highlights",
+	},
+	title_show_desperado = {
+		en = "Show Hive Scum Desperado Highlights",
+	},
+	title_show_target_prioritization = {
+		en = "Show Skitarius Target Prioritization Psalms Highlights",
 	},
 }

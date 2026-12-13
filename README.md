@@ -12,7 +12,12 @@ Highlights specials, elites, and enemies with outlines.
 - Only Show Enemies Targeting Me
 - Max Outline Distance
 - Outline Aimed Enemy (Ignore Distance Limit for Aimed Target, Color)
-- Threat Outline & Color Options (Human Bosses, Monsters, Disablers, Ranged Specials, Poxbursters, Ranged Elites, Melee Elites, Crushers & Maulers, Shooters, Chaff)
+
+**Enemy Colors**
+- Threat Outline & Color Options (Human Bosses, Monsters, Disablers, Ranged Specials, Snipers, Poxbursters, Ranged Elites, Melee Elites, Crushers & Maulers, Shooters, Chaff)
+
+**Game Highlights**
+- Show Game Highlights (Pings, Veteran Focus Target!, Veteran Executioner's Stance, Sister Novitiate Taunts, Psyker Disrupt Destiny, Arbitrator Execution Order, Arbitrator Verispex Installation, Companion Attack Orders, Hive Scum Desperado, Skitarius Target Prioritization Psalms)
 </details>
 
 🔗 **Links:** [Source Code](https://github.com/MaddyMarv/Enemy-Outlines) | [Nexus Mods Profile](https://www.nexusmods.com/profile/indicabunny) | [Support Me on Ko-fi](https://ko-fi.com/indicabunny)
