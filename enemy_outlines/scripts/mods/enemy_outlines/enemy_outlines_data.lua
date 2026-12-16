@@ -342,6 +342,18 @@ return {
 						default_value = true,
 						title = "title_show_target_prioritization",
 					},
+					{
+						setting_id = "show_events",
+						type = "checkbox",
+						default_value = true,
+						title = "title_show_events",
+					},
+					{
+						setting_id = "show_remaining_enemies",
+						type = "checkbox",
+						default_value = true,
+						title = "title_show_remaining_enemies",
+					},
 				},
 			},
 		},

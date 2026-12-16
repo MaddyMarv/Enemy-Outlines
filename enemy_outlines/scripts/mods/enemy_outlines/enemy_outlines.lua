@@ -283,6 +283,8 @@ local GAME_HIGHLIGHT_SETTINGS = {
 	"show_companion_orders",
 	"show_desperado",
 	"show_target_prioritization",
+	"show_events",
+	"show_remaining_enemies",
 }
 
 local TAG_SOURCES = {
@@ -296,6 +298,12 @@ local TAG_SOURCES = {
 local RPC_SOURCES = {
 	psyker_marked_target = "show_disrupt_destiny",
 	adamant_mark_target = "show_execution_order",
+}
+
+local OUTLINE_NAME_SOURCES = {
+	grudge_mark_affected = "show_events",
+	live_story_spillway_void_shield = "show_events",
+	hordes_tagged_remaining_target = "show_remaining_enemies",
 }
 
 local BUFF_SOURCES = {
@@ -361,7 +369,7 @@ local function _clear_suppressed()
 end
 
 mod:hook("OutlineSystem", "add_outline", function(func, self, unit, outline_name)
-	local source = _outline_source
+	local source = OUTLINE_NAME_SOURCES[outline_name] or _outline_source
 	if source and _hidden_source[source] then
 		local suppressed = _suppressed_by_source[source]
 		suppressed[unit] = (suppressed[unit] or 0) + 1
@@ -371,7 +379,7 @@ mod:hook("OutlineSystem", "add_outline", function(func, self, unit, outline_name
 end)
 
 mod:hook("OutlineSystem", "remove_outline", function(func, self, unit, outline_name)
-	local source = _outline_source
+	local source = OUTLINE_NAME_SOURCES[outline_name] or _outline_source
 	local suppressed = source and _suppressed_by_source[source]
 	local count = suppressed and suppressed[unit]
 	if count then

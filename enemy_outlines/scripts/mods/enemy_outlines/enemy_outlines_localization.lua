@@ -143,4 +143,10 @@ return {
 	title_show_target_prioritization = {
 		en = "Show Skitarius Target Prioritization Psalms Highlights",
 	},
+	title_show_events = {
+		en = "Show Event Highlights",
+	},
+	title_show_remaining_enemies = {
+		en = "Show Remaining Enemy Highlights",
+	},
 }
