@@ -274,6 +274,8 @@ local CATEGORY_SETTINGS = {
 
 local GAME_HIGHLIGHT_SETTINGS = {
 	"show_pings",
+	"show_events",
+	"show_remaining_enemies",
 	"show_focus_target",
 	"show_executioners_stance",
 	"show_novitiate_taunt",
@@ -283,8 +285,6 @@ local GAME_HIGHLIGHT_SETTINGS = {
 	"show_companion_orders",
 	"show_desperado",
 	"show_target_prioritization",
-	"show_events",
-	"show_remaining_enemies",
 }
 
 local TAG_SOURCES = {

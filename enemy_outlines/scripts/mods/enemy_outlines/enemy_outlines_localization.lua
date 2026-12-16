@@ -113,8 +113,17 @@ return {
 	group_game_highlights = {
 		en = "Game Highlights",
 	},
+	group_ability_highlights = {
+		en = "Ability Highlights",
+	},
 	title_show_pings = {
 		en = "Show Ping Highlights",
+	},
+	title_show_events = {
+		en = "Show Event Highlights",
+	},
+	title_show_remaining_enemies = {
+		en = "Show Remaining Enemy Highlights",
 	},
 	title_show_focus_target = {
 		en = "Show Veteran Focus Target! Highlights",
@@ -142,11 +151,5 @@ return {
 	},
 	title_show_target_prioritization = {
 		en = "Show Skitarius Target Prioritization Psalms Highlights",
-	},
-	title_show_events = {
-		en = "Show Event Highlights",
-	},
-	title_show_remaining_enemies = {
-		en = "Show Remaining Enemy Highlights",
 	},
 }

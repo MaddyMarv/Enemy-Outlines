@@ -289,6 +289,25 @@ return {
 						title = "title_show_pings",
 					},
 					{
+						setting_id = "show_events",
+						type = "checkbox",
+						default_value = true,
+						title = "title_show_events",
+					},
+					{
+						setting_id = "show_remaining_enemies",
+						type = "checkbox",
+						default_value = true,
+						title = "title_show_remaining_enemies",
+					},
+				},
+			},
+			{
+				setting_id = "group_ability_highlights",
+				tab = mod:localize("tab_game_highlights"),
+				type = "group",
+				sub_widgets = {
+					{
 						setting_id = "show_focus_target",
 						type = "checkbox",
 						default_value = true,
@@ -341,18 +360,6 @@ return {
 						type = "checkbox",
 						default_value = true,
 						title = "title_show_target_prioritization",
-					},
-					{
-						setting_id = "show_events",
-						type = "checkbox",
-						default_value = true,
-						title = "title_show_events",
-					},
-					{
-						setting_id = "show_remaining_enemies",
-						type = "checkbox",
-						default_value = true,
-						title = "title_show_remaining_enemies",
 					},
 				},
 			},
