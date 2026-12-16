@@ -117,39 +117,39 @@ return {
 		en = "Ability Highlights",
 	},
 	title_show_pings = {
-		en = "Show Ping Highlights",
+		en = "Pings",
 	},
 	title_show_events = {
-		en = "Show Event Highlights",
+		en = "Events",
 	},
 	title_show_remaining_enemies = {
-		en = "Show Remaining Enemy Highlights",
+		en = "Remaining Enemies",
 	},
 	title_show_focus_target = {
-		en = "Show Veteran Focus Target! Highlights",
+		en = "Veteran Focus Target!",
 	},
 	title_show_executioners_stance = {
-		en = "Show Veteran Executioner's Stance Highlights",
+		en = "Veteran Executioner's Stance",
 	},
 	title_show_novitiate_taunt = {
-		en = "Show Sister Novitiate Taunt Highlights",
+		en = "Sister Novitiate Taunts",
 	},
 	title_show_disrupt_destiny = {
-		en = "Show Psyker Disrupt Destiny Highlights",
+		en = "Psyker Disrupt Destiny",
 	},
 	title_show_execution_order = {
-		en = "Show Arbitrator Execution Order Highlights",
+		en = "Arbitrator Execution Order",
 	},
 	title_show_verispex = {
-		en = "Show Arbitrator Verispex Installation Highlights",
+		en = "Arbitrator Verispex Installation",
 	},
 	title_show_companion_orders = {
-		en = "Show Companion Attack Order Highlights",
+		en = "Companion Attack Orders",
 	},
 	title_show_desperado = {
-		en = "Show Hive Scum Desperado Highlights",
+		en = "Hive Scum Desperado",
 	},
 	title_show_target_prioritization = {
-		en = "Show Skitarius Target Prioritization Psalms Highlights",
+		en = "Skitarius Target Prioritization Psalms",
 	},
 }
